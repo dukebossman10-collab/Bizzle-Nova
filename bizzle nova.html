@@ -1,0 +1,207 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bizzle Nova</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="3.css" rel="stylesheet" type="text/css">
+    <!-- Paystack SDK -->
+    <script src="inline.js"></script>
+	<style type="text/css">
+	@import url('Untitled_2.css');
+	.auto-style1 {
+		text-align: center;
+	}
+	.auto-style2 {
+	font-size: 40pt;
+}
+.auto-style4 {
+	font-size: 30pt;
+}
+.auto-style5 {
+	font-size: 15pt;
+}
+	.auto-style6 {
+		margin-right: 0px;
+	}
+	</style>
+</head>
+<body>
+
+<header>
+    <h1 class="auto-style1"><span class="auto-style2" lang="en-gb">BIZZLE NOVA</span></h1>
+    <nav>
+        <a href="#shop"><span class="auto-style5">Shop&gt;
+        </span>
+        <a href="#about"><span class="auto-style5">About</span></a>
+        <a href="#contact"><span class="auto-style5">Contact</span></a>
+        <a href="#cart"><span class="auto-style5">Cart (</span><span id="cart-count" class="auto-style5">0</span><span class="auto-style5">)</span></a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2 class="auto-style4">Simple. Stylish. Affordable.</h2>
+    <p class="auto-style4">Quality clothing for everyday wear</p>
+</section>
+
+<section id="shop" class="shop">
+    <h2 class="auto-style4">Our Collection</h2>
+    <div class="products">
+
+        <div class="product">
+            <img alt="" src="img4.jpg">
+            <h3>Classic<span lang="en-gb"> Yeat</span> T-Shirt</h3>
+            <p>GHS 120</p>
+            <button onclick="addToCart('Classic T-Shirt', 120)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img alt="" src="img5.jpg">
+            <h3><span lang="en-gb">Classic T-Shirt</span></h3>
+            <p>GHS 120</p>
+            <button onclick="addToCart('Classic T-Shirt', 120)">Add to Cart</button>
+        </div>
+        <div  class="product">
+            <img alt="" src="img3.jpg">
+            <h3><span lang="en-gb">Built different designer T-Shirt</span></h3>
+            <p>GHS 120</p>
+            <button onclick="addToCart('Classic T-Shirt', 120)">Add to Cart</button>
+        </div>
+         <div class="product">
+            &nbsp;<img alt="" src="file:///C:/Users/reneb/Downloads/move%20in%20christ.jpg" style="width: 100%" style="height:100%"><h3><span lang="en-gb">Move in 
+			 Christ T-Shirt</span></h3>
+            <p>GHS 150</p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+        <div class="product">
+            &nbsp;<img alt="" height="244" src="eye%20man.jpg" style="width: 100%"><h3>
+			<span lang="en-gb">Eye-Premium diamond patches Sweater</span></h3>
+            <p>GHS <span lang="en-gb">.999.99</span></p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+        <div class="product">
+            &nbsp;<img alt="" height="171" src="Copilot_20260109_234646.png" class="auto-style6" width="127"><h3>
+			<span lang="en-gb">Skull Hoodie</span></h3>
+            <p>GHS <span lang="en-gb">300</span></p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            &nbsp;<img alt="" height="212" src="fearless.png" style="width: 100%S"><h3>
+			<span lang="en-gb">Fearless T-Shirt</span></h3>
+            <p>GHS 1<span lang="en-gb">70</span></p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+        <div class="product">
+            &nbsp;<img alt="" height="129" src="good%20vibes.png" width="180"><h3>
+			<span lang="en-gb">Good Vibes T-Shirt</span></h3>
+            <p>GHS 1<span lang="en-gb">80</span></p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+
+
+
+        <div class="product">
+            &nbsp;<img alt="" src="img6.jpg"><h3><span lang="en-gb">Move in 
+			 Christ T-Shirt(White)</span></h3>
+            <p>GHS 150</p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+        <div align text="left"  class="product">
+            &nbsp;<img alt="" src="img7.jpg" height="197"><h3><span lang="en-gb">No Handouts T-Shirt</span></h3>
+            <p>GHS 150</p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+            <div class="product">
+            &nbsp;<img alt="" src="img8.jpg" height="205"><h3>
+				<span lang="en-gb">Built from Nothing T-Shirt</span></h3>
+            <p>GHS 150</p>
+            <button onclick="addToCart('Classic T-Shirt', 150)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="file:///C:/Users/reneb/OneDrive/Documents/Music/Pictures/cropped%20hoodie.png" alt="Street Hoodie" height="149" width="151">
+            <h3>Street Hoodie</h3>
+            <p>GHS 250</p>
+            <button onclick="addToCart('Street Hoodie', 250)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: GHS <span id="cart-total">0</span></p>
+    <button onclick="payWithPaystack()">Pay Now</button>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>B<span lang="en-gb">izzle Nova,a product designed by a highly motivated 
+	entrepreneur,Duke Bossman,AKA Bizzle,</span> provides quality, affordable fashion for confident people.</p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact<span lang="en-gb"> us</span>&gt;
+    <p>WhatsApp: +233 <span lang="en-gb">534 663 222</span></p>
+    <p>Email: <span lang="en-gb">Dukebossman10@gmail.com</span></p>
+</section>
+
+<footer>
+    <p>© 2025 B<span lang="en-gb">izzle Nova</span></p>
+    <p><a href="https://yourdomain.com" target="_blank">Visit Hosted Sitea></p>
+</footer>
+
+<script>
+let cart = [];
+let total = 0;
+
+function addToCart(name, price) {
+    cart.push({ name, price });
+    total += price;
+    updateCart();
+}
+
+function updateCart() {
+    const cartItems = document.getElementById('cart-items');
+    cartItems.innerHTML = '';
+
+    cart.forEach(item => {
+        let li = document.createElement('li');
+        li.textContent = `${item.name} - GHS ${item.price}`;
+        cartItems.appendChild(li);
+    });
+
+    document.getElementById('cart-total').textContent = total;
+    document.getElementById('cart-count').textContent = cart.length;
+}
+
+// Paystack Payment
+function payWithPaystack() {
+    if (cart.length === 0) {
+        alert('Your cart is empty');
+        return;
+    }
+
+    var handler = PaystackPop.setup({
+        key: 'YOUR_PUBLIC_KEY', // replace with your Paystack public key
+        email: 'customer@example.com',
+        amount: total * 100, // Paystack uses pesewas
+        currency: "GHS",
+        ref: '' + Math.floor(Math.random() * 1000000000 + 1),
+        callback: function(response) {
+            alert('Payment complete! Ref: ' + response.reference);
+            cart = [];
+            total = 0;
+            updateCart();
+        },
+        onClose: function() {
+            alert('Transaction was not completed.');
+        }
+    });
+
+    handler.openIframe();
+}
+</script>
+
+</body>
+</html>
